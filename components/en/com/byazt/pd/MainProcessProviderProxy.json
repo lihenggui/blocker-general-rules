@@ -1,8 +1,0 @@
-{
-    "name": "com.byazt.pd.MainProcessProviderProxy",
-    "description": "When a Pangle ad feature requests shared data, this Provider makes the data used by that feature available.",
-    "disableEffect": "Pangle ad features that rely on this shared data may fail; the host app's main features remain available.",
-    "contributor": "blocker-component-index",
-    "recommendToBlock": true,
-    "lastUpdateTime": "2026-10-28T18:26:36Z"
-}

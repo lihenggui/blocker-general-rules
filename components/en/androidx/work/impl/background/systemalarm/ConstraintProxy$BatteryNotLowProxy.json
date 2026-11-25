@@ -1,8 +1,5 @@
 {
     "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$BatteryNotLowProxy",
-    "description": "The AndroidX WorkManager Receiver reacts when Android reports a low battery or a recovered battery and rechecks background tasks that require enough charge.",
-    "disableEffect": "Tasks waiting for a safe battery level may not resume promptly after the battery state changes.",
-    "contributor": "blocker-component-index",
-    "recommendToBlock": false,
-    "lastUpdateTime": "2026-10-28T18:26:36Z"
+    "description": "Proxy for Battery Not Low constraint.",
+    "recommendToBlock": false
 }

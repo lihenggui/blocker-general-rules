@@ -1,8 +1,5 @@
 {
     "name": "androidx.work.impl.background.systemalarm.ConstraintProxy$StorageNotLowProxy",
-    "description": "The AndroidX WorkManager Receiver reacts when device storage becomes low or available again and rechecks tasks that require free storage.",
-    "disableEffect": "Tasks waiting for free storage may not resume after space becomes available.",
-    "contributor": "blocker-component-index",
-    "recommendToBlock": false,
-    "lastUpdateTime": "2026-10-28T18:26:36Z"
+    "description": "Proxy for Storage Not Low constraint.",
+    "recommendToBlock": false
 }

@@ -1,8 +1,0 @@
-{
-    "name": "com.byazt.pkn.TTDelegateActivity",
-    "description": "When Pangle needs access for an ad feature, this hidden Activity opens Android's permission prompt for location, phone information, or storage and returns the choice to the SDK.",
-    "disableEffect": "Pangle cannot request those permissions through this screen, so ad features that need them lose access; the host app's own permission flows are unaffected.",
-    "contributor": "blocker-component-index",
-    "recommendToBlock": true,
-    "lastUpdateTime": "2026-10-28T18:26:36Z"
-}

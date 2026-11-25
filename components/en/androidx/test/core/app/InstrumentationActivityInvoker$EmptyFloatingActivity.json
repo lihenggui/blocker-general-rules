@@ -1,8 +1,0 @@
-{
-    "name": "androidx.test.core.app.InstrumentationActivityInvoker$EmptyFloatingActivity",
-    "description": "AndroidX Test Core starts this blank floating Activity during instrumentation tests to pause another screen and check its paused state.",
-    "disableEffect": "Tests that rely on this screen lifecycle transition may fail or time out; normal app navigation is unaffected.",
-    "contributor": "blocker-component-index",
-    "recommendToBlock": true,
-    "lastUpdateTime": "2026-10-28T18:26:36Z"
-}

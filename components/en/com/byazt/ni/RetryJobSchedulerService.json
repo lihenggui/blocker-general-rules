@@ -1,8 +1,0 @@
-{
-    "name": "com.byazt.ni.RetryJobSchedulerService",
-    "description": "Android starts this Service when Pangle's scheduled retry is due and the required network is available, then it returns the download task to the downloader.",
-    "disableEffect": "Interrupted Pangle downloads may not resume automatically after the scheduled delay and network conditions are met.",
-    "contributor": "blocker-component-index",
-    "recommendToBlock": true,
-    "lastUpdateTime": "2026-10-28T18:26:36Z"
-}

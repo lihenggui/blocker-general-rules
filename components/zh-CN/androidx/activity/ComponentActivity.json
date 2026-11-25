@@ -1,8 +1,7 @@
 {
     "name": "androidx.activity.ComponentActivity",
-    "description": "AndroidX Activity 提供可显示内容的基础应用界面，并在应用暂停或重新启动时保存和恢复界面状态。它还处理系统返回操作以及打开其他界面后返回的结果；分析到的清单没有为它配置启动入口，因此只有应用或测试直接启动时才会打开。",
-    "disableEffect": "直接打开此基础界面的测试或应用操作将无法再使用它。",
-    "contributor": "blocker-component-index",
-    "recommendToBlock": true,
-    "lastUpdateTime": "2026-10-28T18:26:36Z"
+    "description": "Base class for activities that enables composition of higher level components. * Rather than all functionality being built directly into this class, only the minimal set of lower level building blocks are included. Higher level components can then be used as needed without enforcing a deep Activity class hierarchy or strong coupling between components.",
+    "contributor": "Mercury",
+    "recommendToBlock": false,
+    "lastUpdateTime": "2023-11-19T16:44:59.943831400Z"
 }
