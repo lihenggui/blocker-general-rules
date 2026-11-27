@@ -8122,5 +8122,92 @@
     "contributors": [
       "blocker-component-index"
     ]
+  },
+  {
+    "id": 516,
+    "name": "Alliance SSP",
+    "company": "Beijing Leyou Sunshine Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.alliance.ssp.ad.core."
+    ],
+    "useRegexSearch": false,
+    "description": "Alliance SSP is the Youtui Android SDK for displaying advertisements in apps.",
+    "sideEffect": "Ads served through these components may fail to display, and downloads started from those ads may be unavailable.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 517,
+    "name": "VLion Ads",
+    "company": "Shanghai Ruishi Network Technology Co., Ltd.",
+    "searchKeyword": [
+      "cn.vlion.ad.inland.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "The VLion Android advertising SDK displays in-app ads, including interstitial and rewarded video ads.",
+    "sideEffect": "Interstitial ads and rewarded videos handled by these components may fail to display, and features that require viewing a rewarded video may be unavailable.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 518,
+    "name": "LTMB Ads",
+    "company": "LiteMob (Beijing) Network Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.ltmb.ltadsdk.adx.ad.",
+      "com.ltmb.ltsdk.core.mt.ad.",
+      "com.ltmb.ltsdk.core.view.ad.",
+      "com.ltmb.ltsdk.art.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "The LiteMob Android advertising SDK displays in-app ads from multiple sources, including interstitial and rewarded video ads.",
+    "sideEffect": "Ads handled by these components may fail to display, and features that depend on rewarded videos may be unavailable.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 519,
+    "name": "Gameley TemplateSDK Ads",
+    "company": "Beijing Leyou Sunshine Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.gameley.templatesdk.ad.impl."
+    ],
+    "useRegexSearch": false,
+    "description": "Gameley TemplateSDK is an Android module used by the Mobit advertising SDK to display in-app advertisements.",
+    "sideEffect": "Interstitial ads, rewarded ads, and ad landing pages handled by this module may fail to open. Rewards that depend on these ads may be unavailable.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 520,
+    "name": "CJ Mobile Ads",
+    "company": "Shanghai Lingye Information Technology Co., Ltd.",
+    "searchKeyword": [
+      "cj.mobile.ad.supply."
+    ],
+    "useRegexSearch": false,
+    "description": "The CJ Mobile Android advertising SDK uses this module to display rewarded video ads and web-based ad content.",
+    "sideEffect": "Rewarded videos and ad pages handled by this module may fail to open, and the associated rewards may be unavailable.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 521,
+    "name": "Baihe Ads",
+    "company": "Hangzhou Baihe Information Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.baihemob.ad.h5."
+    ],
+    "useRegexSearch": false,
+    "description": "The Baihe Android advertising SDK uses this module to display HTML5 and video ads.",
+    "sideEffect": "Web-based ads and video ads handled by this module may fail to display.",
+    "contributors": [
+      "@nmsglmg"
+    ]
   }
 ]

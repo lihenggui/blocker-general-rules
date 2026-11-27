@@ -8122,5 +8122,92 @@
     "contributors": [
       "blocker-component-index"
     ]
+  },
+  {
+    "id": 516,
+    "name": "优推广告 SDK",
+    "company": "北京乐游阳光科技有限公司",
+    "searchKeyword": [
+      "com.alliance.ssp.ad.core."
+    ],
+    "useRegexSearch": false,
+    "description": "优推广告 SDK（Alliance SSP）用于在 Android 应用内展示广告。",
+    "sideEffect": "通过这些组件投放的广告可能无法展示，从这些广告发起的下载可能无法进行。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 517,
+    "name": "VLion 瑞狮广告",
+    "company": "上海瑞狮网络科技有限公司",
+    "searchKeyword": [
+      "cn.vlion.ad.inland.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "VLion 瑞狮广告 SDK 用于在 Android 应用内展示广告，包括插屏广告和激励视频广告。",
+    "sideEffect": "由这些组件展示的插屏广告和激励视频可能无法播放或显示，要求观看激励视频的功能可能无法使用。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 518,
+    "name": "莱特摩比广告",
+    "company": "莱特摩比（北京）网络技术有限公司",
+    "searchKeyword": [
+      "com.ltmb.ltadsdk.adx.ad.",
+      "com.ltmb.ltsdk.core.mt.ad.",
+      "com.ltmb.ltsdk.core.view.ad.",
+      "com.ltmb.ltsdk.art.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "莱特摩比广告 SDK 用于在 Android 应用内展示来自多个广告源的广告，包括插屏广告和激励视频广告。",
+    "sideEffect": "由这些组件展示的广告可能无法显示，依赖激励视频的功能可能无法使用。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 519,
+    "name": "Gameley TemplateSDK 广告",
+    "company": "北京乐游阳光科技有限公司",
+    "searchKeyword": [
+      "com.gameley.templatesdk.ad.impl."
+    ],
+    "useRegexSearch": false,
+    "description": "Gameley TemplateSDK 是 Mobit 广告 SDK 所使用的 Android 模块，用于在应用内展示广告。",
+    "sideEffect": "由此模块处理的插屏广告、激励广告及广告落地页可能无法打开，依赖这些广告的奖励可能无法领取。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 520,
+    "name": "领页广告",
+    "company": "上海领页信息科技有限公司",
+    "searchKeyword": [
+      "cj.mobile.ad.supply."
+    ],
+    "useRegexSearch": false,
+    "description": "领页 Android 广告 SDK 通过此模块展示激励视频广告和网页广告内容。",
+    "sideEffect": "由此模块处理的激励视频和广告页面可能无法打开，相关奖励可能无法领取。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 521,
+    "name": "白盒广告",
+    "company": "杭州白盒信息科技有限公司",
+    "searchKeyword": [
+      "com.baihemob.ad.h5."
+    ],
+    "useRegexSearch": false,
+    "description": "白盒 Android 广告 SDK 通过此模块展示 HTML5 广告和视频广告。",
+    "sideEffect": "由此模块处理的网页广告和视频广告可能无法展示。",
+    "contributors": [
+      "@nmsglmg"
+    ]
   }
 ]
