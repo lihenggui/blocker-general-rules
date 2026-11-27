@@ -334,7 +334,9 @@
     "searchKeyword": [
       "com.bilibili.ad.",
       "com.bilibili.adcommon.",
-      "tv.danmaku.bili.ui.webview.service.adv."
+      "tv.danmaku.bili.ui.webview.service.adv.",
+      "tv.danmaku.bili.splash.ad.",
+      "kntr.app.ad."
     ],
     "useRegexSearch": false,
     "description": "哔哩哔哩游戏SDK开发包（简称：SDK）主要用来向第三方应用程序提供便捷、安全以及可靠的登录、支付服务。本文主要描述SDK用户登录、支付接口的使用方法，供合作伙伴的开发者接入使用。",
@@ -342,7 +344,8 @@
     "sideEffect": "未知",
     "contributors": [
       "溯澜染汐",
-      "Mercury"
+      "Mercury",
+      "@nmsglmg"
     ]
   },
   {
@@ -7330,13 +7333,13 @@
     "searchKeyword": [
       "com.tencent.mm.plugin.sns.ui.SnsAdLBSAuthManagerUI",
       "com.tencent.mm.plugin.sns.ui.VideoAdPlayerUI",
-      "com.tencent.mm.plugin.appbrand.ad.ui.",
+      "com.tencent.mm.plugin.appbrand.ad.",
       "com.tencent.mm.plugin.sns.ui.SnsAd",
       "com.tencent.mm.plugin.sns.ad."
     ],
-    "description": "* Website: https://wechat.com, https://weixin.qq.com\n* Comment: WeChat is the most popular chat client in China and may become the official app for state identification.\n* Category: Maps, Location\n* Code signature: `com.tencent.map.geolocation|com.tencent.mm.plugin.location.|com.tencent.mm.plugin.location_soso.|com.tencent.mm.plugin.location_google.`\n* Network signature: `map.qq\\.com`\n* Maven repository: `NA`\n* Artifact ID: `NC`\n* Group ID: `com.tencent` \n* Gradle: `NC`\n* Additional links: [Reverse-engineered WeChat code](https://github.com/reverseengineeringer/com.tencent.mm)\n* Notes: [\"WeChat poised to become China’s official electronic ID system\", South China Morning Post](http://www.scmp.com/tech/social-gadgets/article/2125736/wechat-poised-become-chinas-official-electronic-id-system)",
+    "description": "微信内置广告模块在朋友圈和小程序中展示广告。",
     "contributors": [
-      "@nmsglmgg"
+      "@nmsglmg"
     ]
   },
   {
@@ -7356,7 +7359,7 @@
     "safeToBlock": true,
     "sideEffect": "未知",
     "contributors": [
-      "@nmsglmgg"
+      "@nmsglmg"
     ]
   },
   {
@@ -7372,7 +7375,7 @@
     "safeToBlock": true,
     "sideEffect": "未知",
     "contributors": [
-      "@nmsglmgg"
+      "@nmsglmg"
     ]
   },
   {
@@ -7395,7 +7398,7 @@
     "safeToBlock": true,
     "sideEffect": "未知",
     "contributors": [
-      "@nmsglmgg"
+      "@nmsglmg"
     ]
   },
   {
@@ -8206,6 +8209,161 @@
     "useRegexSearch": false,
     "description": "白盒 Android 广告 SDK 通过此模块展示 HTML5 广告和视频广告。",
     "sideEffect": "由此模块处理的网页广告和视频广告可能无法展示。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 522,
+    "name": "网易云音乐广告",
+    "company": "杭州网易云音乐科技有限公司",
+    "searchKeyword": [
+      "com.netease.cloudmusic.module.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "网易云音乐的内置广告模块展示应用内广告，包括横幅广告和激励视频广告。",
+    "sideEffect": "此模块展示的广告将不再出现。依赖观看激励广告的功能可能无法使用。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 523,
+    "name": "酷安广告",
+    "company": "深圳酷安网络科技有限公司",
+    "searchKeyword": [
+      "com.coolapk.market.view.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "酷安的内置广告模块展示应用内广告，包括视频广告和插屏广告。",
+    "sideEffect": "依赖此模块的广告可能不再出现，其落地页可能无法打开。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 524,
+    "name": "书旗小说广告",
+    "company": "至远悦读（广州）文学信息技术有限公司",
+    "searchKeyword": [
+      "com.shuqi.controller.ad.huichuan."
+    ],
+    "useRegexSearch": false,
+    "description": "书旗小说的汇川广告模块在应用内展示激励视频广告，并打开广告页面。",
+    "sideEffect": "依赖此模块的激励视频广告和广告页面可能无法打开。需要观看此类广告才能领取的奖励可能无法获得。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 525,
+    "name": "小红书广告",
+    "company": "行吟信息科技（上海）有限公司",
+    "searchKeyword": [
+      "com.xingin.advert."
+    ],
+    "useRegexSearch": false,
+    "description": "小红书的内置广告模块展示开屏广告和插屏广告等广告内容。",
+    "sideEffect": "依赖此模块的开屏广告和插屏广告可能不再出现。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 526,
+    "name": "闲鱼广告",
+    "company": "浙江阿里巴巴闲鱼网络科技有限公司",
+    "searchKeyword": [
+      "com.taobao.fleamarket.splashad."
+    ],
+    "useRegexSearch": false,
+    "description": "闲鱼的开屏广告模块在应用启动时展示广告。",
+    "sideEffect": "此模块展示的开屏广告将不再出现。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 527,
+    "name": "起点读书广告",
+    "company": "上海玄霆娱乐信息科技有限公司",
+    "searchKeyword": [
+      "com.qidian.QDReader.ui.activity.SplashADActivity"
+    ],
+    "useRegexSearch": false,
+    "description": "起点读书通过此界面在应用启动时展示广告。",
+    "sideEffect": "此界面展示的开屏广告将不再出现。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 528,
+    "name": "大众点评广告",
+    "company": "上海汉涛信息咨询有限公司",
+    "searchKeyword": [
+      "com.dianping.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "大众点评的内置广告模块在应用内展示广告。",
+    "sideEffect": "此模块展示的广告可能不再出现。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 529,
+    "name": "百度广告",
+    "iconUrl": "icon/baidu.svg",
+    "company": "百度",
+    "searchKeyword": [
+      "com.baidu.searchbox.ad.dazzle."
+    ],
+    "useRegexSearch": false,
+    "description": "百度应用通过 Dazzle 广告模块展示应用内广告。",
+    "sideEffect": "此模块展示的广告可能不再出现。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 530,
+    "name": "美团广告",
+    "company": "美团",
+    "searchKeyword": [
+      "com.sankuai.meituan.msv.page.outsidead.splashad."
+    ],
+    "useRegexSearch": false,
+    "description": "美团应用通过此模块展示开屏广告。",
+    "sideEffect": "此模块展示的开屏广告将不再出现。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 531,
+    "name": "鱼泡广告",
+    "company": "成都鱼泡科技有限公司",
+    "searchKeyword": [
+      "com.yupao.launch.yp.HotSplashAdActivity"
+    ],
+    "useRegexSearch": false,
+    "description": "鱼泡直聘通过此界面展示开屏广告。",
+    "sideEffect": "此界面展示的开屏广告将不再出现。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 532,
+    "name": "欢太主题商店广告",
+    "company": "欢太",
+    "searchKeyword": [
+      "com.wx.desktop.bathmos.ui.SplashAdActivity"
+    ],
+    "useRegexSearch": false,
+    "description": "欢太主题商店的互动桌面模块通过此界面展示开屏广告。",
+    "sideEffect": "此界面展示的开屏广告将不再出现。",
     "contributors": [
       "@nmsglmg"
     ]

@@ -334,7 +334,9 @@
     "searchKeyword": [
       "com.bilibili.ad.",
       "com.bilibili.adcommon.",
-      "tv.danmaku.bili.ui.webview.service.adv."
+      "tv.danmaku.bili.ui.webview.service.adv.",
+      "tv.danmaku.bili.splash.ad.",
+      "kntr.app.ad."
     ],
     "useRegexSearch": false,
     "description": "The Bilibili Game SDK development kit (referred to as SDK) is mainly used to provide convenient, secure, and reliable login and payment services to third-party applications. This article mainly describes the usage methods of the SDK's user login and payment interfaces for developers of partner companies to access and use.",
@@ -342,7 +344,8 @@
     "sideEffect": "Unknown",
     "contributors": [
       "溯澜染汐",
-      "Mercury"
+      "Mercury",
+      "@nmsglmg"
     ]
   },
   {
@@ -7330,13 +7333,13 @@
     "searchKeyword": [
       "com.tencent.mm.plugin.sns.ui.SnsAdLBSAuthManagerUI",
       "com.tencent.mm.plugin.sns.ui.VideoAdPlayerUI",
-      "com.tencent.mm.plugin.appbrand.ad.ui.",
+      "com.tencent.mm.plugin.appbrand.ad.",
       "com.tencent.mm.plugin.sns.ui.SnsAd",
       "com.tencent.mm.plugin.sns.ad."
     ],
-    "description": "* Website: https://wechat.com, https://weixin.qq.com\n* Comment: WeChat is the most popular chat client in China and may become the official app for state identification.\n* Category: Maps, Location\n* Code signature: `com.tencent.map.geolocation|com.tencent.mm.plugin.location.|com.tencent.mm.plugin.location_soso.|com.tencent.mm.plugin.location_google.`\n* Network signature: `map.qq\\.com`\n* Maven repository: `NA`\n* Artifact ID: `NC`\n* Group ID: `com.tencent` \n* Gradle: `NC`\n* Additional links: [Reverse-engineered WeChat code](https://github.com/reverseengineeringer/com.tencent.mm)\n* Notes: [\"WeChat poised to become China’s official electronic ID system\", South China Morning Post](http://www.scmp.com/tech/social-gadgets/article/2125736/wechat-poised-become-chinas-official-electronic-id-system)",
+    "description": "WeChat's in-app advertising modules display advertisements in Moments and mini programs.",
     "contributors": [
-      "@nmsglmgg"
+      "@nmsglmg"
     ]
   },
   {
@@ -7356,7 +7359,7 @@
     "safeToBlock": true,
     "sideEffect": "Unknown",
     "contributors": [
-      "@nmsglmgg"
+      "@nmsglmg"
     ]
   },
   {
@@ -7372,7 +7375,7 @@
     "safeToBlock": true,
     "sideEffect": "Unknown",
     "contributors": [
-      "@nmsglmgg"
+      "@nmsglmg"
     ]
   },
   {
@@ -7395,7 +7398,7 @@
     "safeToBlock": true,
     "sideEffect": "Unknown",
     "contributors": [
-      "@nmsglmgg"
+      "@nmsglmg"
     ]
   },
   {
@@ -8206,6 +8209,161 @@
     "useRegexSearch": false,
     "description": "The Baihe Android advertising SDK uses this module to display HTML5 and video ads.",
     "sideEffect": "Web-based ads and video ads handled by this module may fail to display.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 522,
+    "name": "NetEase Cloud Music advertisement",
+    "company": "Hangzhou NetEase Cloud Music Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.netease.cloudmusic.module.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "The NetEase Cloud Music app's advertising module displays in-app advertisements, including banner ads and rewarded video ads.",
+    "sideEffect": "Advertisements shown by this module will no longer appear. Features that depend on watching rewarded ads may become unavailable.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 523,
+    "name": "Coolapk advertisement",
+    "company": "Shenzhen Coolapk Network Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.coolapk.market.view.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "The Coolapk app's advertising module displays in-app advertisements, including video and interstitial ads.",
+    "sideEffect": "Advertisements that use this module may no longer appear, and their landing pages may fail to open.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 524,
+    "name": "Shuqi Novel advertisement",
+    "company": "Zhiyuan Yuedu (Guangzhou) Literature Information Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.shuqi.controller.ad.huichuan."
+    ],
+    "useRegexSearch": false,
+    "description": "Shuqi Novel's Huichuan advertising module displays rewarded video ads and opens ad pages within the app.",
+    "sideEffect": "Rewarded video ads and ad pages that use this module may fail to open. Rewards that require watching those ads may become unavailable.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 525,
+    "name": "Xiaohongshu advertisement",
+    "company": "Xingyin Information Technology (Shanghai) Co., Ltd.",
+    "searchKeyword": [
+      "com.xingin.advert."
+    ],
+    "useRegexSearch": false,
+    "description": "The Xiaohongshu app's advertising module displays advertisements such as startup and interstitial ads.",
+    "sideEffect": "Startup and interstitial advertisements that use this module may no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 526,
+    "name": "Xianyu advertisement",
+    "company": "Zhejiang Alibaba Xianyu Network Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.taobao.fleamarket.splashad."
+    ],
+    "useRegexSearch": false,
+    "description": "The Xianyu app's startup advertising module displays advertisements when the app opens.",
+    "sideEffect": "Startup advertisements shown by this module will no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 527,
+    "name": "Qidian advertisement",
+    "company": "Shanghai Xuanting Entertainment Information Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.qidian.QDReader.ui.activity.SplashADActivity"
+    ],
+    "useRegexSearch": false,
+    "description": "The Qidian reading app uses this activity to display advertisements at startup.",
+    "sideEffect": "Startup advertisements shown by this activity will no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 528,
+    "name": "Dianping advertisement",
+    "company": "Shanghai Hantao Information Consulting Co., Ltd.",
+    "searchKeyword": [
+      "com.dianping.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "The Dianping app's advertising module displays advertisements within the app.",
+    "sideEffect": "Advertisements displayed by this module may no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 529,
+    "name": "Baidu advertisement",
+    "iconUrl": "icon/baidu.svg",
+    "company": "Baidu",
+    "searchKeyword": [
+      "com.baidu.searchbox.ad.dazzle."
+    ],
+    "useRegexSearch": false,
+    "description": "The Dazzle advertising module displays advertisements in the Baidu app.",
+    "sideEffect": "Advertisements displayed by this module may no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 530,
+    "name": "Meituan advertisement",
+    "company": "Meituan",
+    "searchKeyword": [
+      "com.sankuai.meituan.msv.page.outsidead.splashad."
+    ],
+    "useRegexSearch": false,
+    "description": "The Meituan app uses this module to display startup advertisements.",
+    "sideEffect": "Startup advertisements shown by this module will no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 531,
+    "name": "Yupao advertisement",
+    "company": "Chengdu Yupao Technology Co., Ltd.",
+    "searchKeyword": [
+      "com.yupao.launch.yp.HotSplashAdActivity"
+    ],
+    "useRegexSearch": false,
+    "description": "The Yupao recruitment app uses this activity to display startup advertisements.",
+    "sideEffect": "Startup advertisements shown by this activity will no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 532,
+    "name": "HeyTap Theme Store advertisement",
+    "company": "HeyTap",
+    "searchKeyword": [
+      "com.wx.desktop.bathmos.ui.SplashAdActivity"
+    ],
+    "useRegexSearch": false,
+    "description": "The interactive desktop module in HeyTap Theme Store uses this activity to display splash ads.",
+    "sideEffect": "Splash ads shown by this activity will no longer appear.",
     "contributors": [
       "@nmsglmg"
     ]
