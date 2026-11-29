@@ -155,7 +155,6 @@
   {
     "id": 8,
     "name": "Tencent Advertising",
-    "iconUrl": "icon/tencent.svg",
     "company": "Tencent",
     "searchKeyword": [
       "com.qq.e.",
@@ -174,7 +173,6 @@
   {
     "id": 9,
     "name": "Tencent Mobile Push",
-    "iconUrl": "icon/tencent.svg",
     "company": "Tencent",
     "searchKeyword": [
       "com.tencent.android.tpush.",
@@ -192,7 +190,6 @@
   {
     "id": 10,
     "name": "Tencent Mobile Analytics",
-    "iconUrl": "icon/tencent.svg",
     "company": "Tencent",
     "searchKeyword": [
       "com.tencent.mid.api.MidProvider."
@@ -209,7 +206,6 @@
   {
     "id": 11,
     "name": "Tencent Bugly",
-    "iconUrl": "icon/tencent.svg",
     "company": "Tencent",
     "searchKeyword": [
       "com.tencent.bugly."
@@ -229,7 +225,6 @@
   {
     "id": 12,
     "name": "Tencent Tinker hot update",
-    "iconUrl": "icon/tencent.svg",
     "company": "Tencent",
     "searchKeyword": [
       "com.tencent.tinker.",
@@ -247,7 +242,6 @@
   {
     "id": 13,
     "name": "Tencent Browser Service (X5 Kernel)",
-    "iconUrl": "icon/tencent.svg",
     "company": "Tencent",
     "searchKeyword": [
       "com.tencent.smtt."
@@ -456,7 +450,7 @@
   {
     "id": 24,
     "name": "Google Ads",
-    "iconUrl": "icon/google.svg",
+    "iconUrl": "icon/google-ads.svg",
     "company": "Google",
     "searchKeyword": [
       "com.google.ads.",
@@ -558,7 +552,7 @@
   {
     "id": 28,
     "name": "Rongyun push",
-    "iconUrl": "icon/rongyun.png",
+    "iconUrl": "icon/rongcloud.svg",
     "company": "RongCloud",
     "searchKeyword": [
       "io.rong.push."
@@ -628,7 +622,6 @@
   {
     "id": 34,
     "name": "Vivo message push service",
-    "iconUrl": "icon/vivo.svg",
     "company": "vivo",
     "searchKeyword": [
       "com.vivo.push.sdk."
@@ -645,7 +638,6 @@
   {
     "id": 35,
     "name": "Vivo Advertising Alliance",
-    "iconUrl": "icon/vivo.svg",
     "company": "vivo",
     "searchKeyword": [
       "com.vivo.mobilead.",
@@ -664,7 +656,6 @@
   {
     "id": 36,
     "name": "Oppo Push Service",
-    "iconUrl": "icon/oppo.svg",
     "company": "OPPO",
     "searchKeyword": [
       ".heytap.msp.push",
@@ -683,7 +674,6 @@
   {
     "id": 37,
     "name": "Oppo Advertising Alliance",
-    "iconUrl": "icon/oppo.svg",
     "company": "OPPO",
     "searchKeyword": [
       "com.oppo.mobad.",
@@ -722,6 +712,7 @@
   {
     "id": 39,
     "name": "Google DoubleClick",
+    "iconUrl": "icon/google-campaign-manager.svg",
     "company": "Google",
     "networkSignature": [
       "2mdn\\.net",
@@ -905,6 +896,7 @@
   {
     "id": 49,
     "name": "AppNexus",
+    "iconUrl": "icon/microsoft.svg",
     "company": "Microsoft",
     "searchKeyword": [
       "com.appnexus.opensdk."
@@ -945,7 +937,6 @@
   {
     "id": 51,
     "name": "Braze (formerly Appboy)",
-    "iconUrl": "icon/braze.svg",
     "company": "Braze",
     "searchKeyword": [
       "com.appboy"
@@ -997,6 +988,7 @@
   {
     "id": 54,
     "name": "Sizmek",
+    "iconUrl": "icon/amazon.svg",
     "company": "Amazon",
     "searchKeyword": [
       ".sizmek."
@@ -1044,6 +1036,7 @@
   {
     "id": 57,
     "name": "Flurry",
+    "iconUrl": "icon/yahoo.svg",
     "company": "Yahoo",
     "searchKeyword": [
       "com.flurry."
@@ -1060,6 +1053,7 @@
   {
     "id": 58,
     "name": "HockeyApp",
+    "iconUrl": "icon/microsoft.svg",
     "company": "Microsoft",
     "searchKeyword": [
       "net.hockeyapp."
@@ -1096,6 +1090,7 @@
   {
     "id": 60,
     "name": "LeanPlum",
+    "iconUrl": "icon/clevertap.svg",
     "company": "CleverTap",
     "searchKeyword": [
       "com.leanplum."
@@ -1179,6 +1174,7 @@
   {
     "id": 65,
     "name": "Nexage",
+    "iconUrl": "icon/yahoo.svg",
     "company": "Yahoo",
     "searchKeyword": [
       "com.nexage.android.",
@@ -1196,6 +1192,7 @@
   {
     "id": 66,
     "name": "Ogury Presage",
+    "iconUrl": "icon/ogury.svg",
     "company": "Ogury",
     "searchKeyword": [
       "io.presage.",
@@ -1245,6 +1242,7 @@
   {
     "id": 69,
     "name": "Tune",
+    "iconUrl": "icon/branch.svg",
     "company": "Branch",
     "searchKeyword": [
       "com.tune",
@@ -1262,6 +1260,7 @@
   {
     "id": 70,
     "name": "Pushwoosh",
+    "iconUrl": "icon/pushwoosh.svg",
     "company": "Pushwoosh",
     "searchKeyword": [
       "com.pushwoosh"
@@ -1278,6 +1277,7 @@
   {
     "id": 71,
     "name": "Demdex",
+    "iconUrl": "icon/adobe.svg",
     "company": "Adobe",
     "searchKeyword": [
       "com.adobe.mobile.Analytics",
@@ -1312,6 +1312,7 @@
   {
     "id": 73,
     "name": "ExactTarget",
+    "iconUrl": "icon/salesforce.svg",
     "company": "Salesforce",
     "searchKeyword": [
       "com.exacttarget."
@@ -1328,6 +1329,7 @@
   {
     "id": 74,
     "name": "Omniture",
+    "iconUrl": "icon/adobe.svg",
     "company": "Adobe",
     "searchKeyword": [
       "com.omniture.",
@@ -1380,6 +1382,7 @@
   {
     "id": 77,
     "name": "CrowdTangle",
+    "iconUrl": "icon/meta.svg",
     "company": "Meta",
     "networkSignature": [
       "api\\.crowdtangle\\.com"
@@ -1568,6 +1571,7 @@
   {
     "id": 88,
     "name": "HelpShift",
+    "iconUrl": "icon/helpshift.svg",
     "company": "Keywords Studios",
     "searchKeyword": [
       "com.helpshift"
@@ -1616,6 +1620,7 @@
   {
     "id": 91,
     "name": "Moat",
+    "iconUrl": "icon/oracle.svg",
     "company": "Oracle",
     "searchKeyword": [
       "com.moat.analytics.mobile."
@@ -1642,6 +1647,7 @@
   {
     "id": 92,
     "name": "Segment",
+    "iconUrl": "icon/twilio.svg",
     "company": "Twilio",
     "searchKeyword": [
       "com.segment.analytics."
@@ -1659,6 +1665,7 @@
   {
     "id": 93,
     "name": "Mobile Engagement",
+    "iconUrl": "icon/microsoft.svg",
     "company": "Microsoft",
     "searchKeyword": [
       "com.ubikod.capptain.",
@@ -1780,6 +1787,7 @@
   {
     "id": 100,
     "name": "Google Ads",
+    "iconUrl": "icon/google-ads.svg",
     "company": "Google",
     "networkSignature": [
       "\\.google\\.com"
@@ -2201,6 +2209,7 @@
   {
     "id": 124,
     "name": "Baidu APPX",
+    "iconUrl": "icon/baidu.svg",
     "company": "Baidu",
     "searchKeyword": [
       "com.baidu.appx"
@@ -2214,6 +2223,7 @@
   {
     "id": 125,
     "name": "Baidu Location",
+    "iconUrl": "icon/baidu.svg",
     "company": "Baidu",
     "searchKeyword": [
       "com.baidu.location"
@@ -2227,6 +2237,7 @@
   {
     "id": 126,
     "name": "Baidu Map",
+    "iconUrl": "icon/baidu.svg",
     "company": "Baidu",
     "searchKeyword": [
       "com.baidu.mapapi"
@@ -2240,6 +2251,7 @@
   {
     "id": 127,
     "name": "Baidu Mobile Stat",
+    "iconUrl": "icon/baidu.svg",
     "company": "Baidu",
     "searchKeyword": [
       "com.baidu.mobstat"
@@ -2269,6 +2281,7 @@
   {
     "id": 129,
     "name": "Baidu Navigation",
+    "iconUrl": "icon/baidu.svg",
     "company": "Baidu",
     "searchKeyword": [
       "com.baidu.navi"
@@ -2308,7 +2321,7 @@
   {
     "id": 131,
     "name": "Google Tag Manager",
-    "iconUrl": "icon/google.svg",
+    "iconUrl": "icon/google-tag-manager.svg",
     "company": "Google",
     "searchKeyword": [
       "com.google.tagmanager",
@@ -2328,6 +2341,7 @@
   {
     "id": 132,
     "name": "Inmobi",
+    "iconUrl": "icon/inmobi.svg",
     "company": "InMobi",
     "searchKeyword": [
       "com.inmobi",
@@ -2364,6 +2378,7 @@
   {
     "id": 133,
     "name": "Millennial Media",
+    "iconUrl": "icon/yahoo.svg",
     "company": "Yahoo",
     "searchKeyword": [
       "com.millennialmedia."
@@ -2516,6 +2531,7 @@
   {
     "id": 143,
     "name": "MixPanel",
+    "iconUrl": "icon/mixpanel.svg",
     "company": "Mixpanel",
     "searchKeyword": [
       "com.mixpanel."
@@ -2535,6 +2551,7 @@
   {
     "id": 144,
     "name": "Umeng Analytics",
+    "iconUrl": "icon/umeng.svg",
     "company": "Alibaba",
     "searchKeyword": [
       "com.umeng.analytics"
@@ -2556,6 +2573,7 @@
   {
     "id": 145,
     "name": "Umeng Feedback",
+    "iconUrl": "icon/umeng.svg",
     "company": "Alibaba",
     "searchKeyword": [
       "com.umeng.fb"
@@ -2590,6 +2608,7 @@
   {
     "id": 147,
     "name": "Urbanairship",
+    "iconUrl": "icon/airship.svg",
     "company": "Airship",
     "searchKeyword": [
       "com.urbanairship"
@@ -2608,6 +2627,7 @@
   {
     "id": 148,
     "name": "Yandex Ad",
+    "iconUrl": "icon/yandex.svg",
     "company": "Yandex",
     "searchKeyword": [
       "com.yandex.mobile.ads"
@@ -2700,6 +2720,7 @@
   {
     "id": 153,
     "name": "New Relic",
+    "iconUrl": "icon/new-relic.svg",
     "company": "New Relic",
     "searchKeyword": [
       "com.newrelic.agent.",
@@ -2763,6 +2784,7 @@
   {
     "id": 157,
     "name": "Apptimize",
+    "iconUrl": "icon/airship.svg",
     "company": "Airship",
     "searchKeyword": [
       "com.apptimize."
@@ -2797,6 +2819,7 @@
   {
     "id": 159,
     "name": "Dynatrace",
+    "iconUrl": "icon/dynatrace.svg",
     "company": "Dynatrace",
     "searchKeyword": [
       "com.dynatrace.android.app",
@@ -2815,6 +2838,7 @@
   {
     "id": 160,
     "name": "Matomo (Piwik)",
+    "iconUrl": "icon/innocraft.svg",
     "company": "InnoCraft",
     "searchKeyword": [
       "org.piwik",
@@ -2833,6 +2857,7 @@
   {
     "id": 161,
     "name": "AppMetrica",
+    "iconUrl": "icon/appmetrica.svg",
     "company": "Yandex",
     "searchKeyword": [
       "com.yandex.metrica.",
@@ -2926,6 +2951,7 @@
   {
     "id": 166,
     "name": "ironSource",
+    "iconUrl": "icon/unity3d.svg",
     "company": "Unity",
     "searchKeyword": [
       "com.ironsource.",
@@ -2962,6 +2988,7 @@
   {
     "id": 168,
     "name": "Gigya",
+    "iconUrl": "icon/sap.svg",
     "company": "SAP",
     "searchKeyword": [
       "com.gigya."
@@ -3037,6 +3064,7 @@
   {
     "id": 172,
     "name": "Dynamic Yield",
+    "iconUrl": "icon/mastercard.svg",
     "company": "Mastercard",
     "searchKeyword": [
       "com.dynamicyield."
@@ -3057,6 +3085,7 @@
   {
     "id": 173,
     "name": "BlueKai (acquired by Oracle)",
+    "iconUrl": "icon/oracle.svg",
     "company": "Oracle",
     "searchKeyword": [
       "com.bluekai.sdk."
@@ -3176,6 +3205,7 @@
   {
     "id": 180,
     "name": "Placed",
+    "iconUrl": "icon/foursquare.svg",
     "company": "Foursquare",
     "searchKeyword": [
       "com.placed.client"
@@ -3189,6 +3219,7 @@
   {
     "id": 181,
     "name": "Adot",
+    "iconUrl": "icon/veepee.svg",
     "company": "Veepee",
     "searchKeyword": [
       "com.adotmob"
@@ -3207,6 +3238,7 @@
   {
     "id": 182,
     "name": "Appodeal",
+    "iconUrl": "icon/appodeal.svg",
     "company": "Appodeal",
     "searchKeyword": [
       "com.appodeal.ads.",
@@ -3238,6 +3270,7 @@
   {
     "id": 184,
     "name": "Soomla",
+    "iconUrl": "icon/unity3d.svg",
     "company": "Unity",
     "searchKeyword": [
       "com.soomla."
@@ -3254,6 +3287,7 @@
   {
     "id": 185,
     "name": "Adincube",
+    "iconUrl": "icon/ogury.svg",
     "company": "Ogury",
     "searchKeyword": [
       "com.adincube.sdk."
@@ -3292,6 +3326,7 @@
   {
     "id": 187,
     "name": "Branch",
+    "iconUrl": "icon/branch.svg",
     "company": "Branch",
     "searchKeyword": [
       "io.branch."
@@ -3371,6 +3406,7 @@
   {
     "id": 191,
     "name": "Mapbox",
+    "iconUrl": "icon/mapbox.svg",
     "company": "Mapbox",
     "searchKeyword": [
       "com.mapbox.mapboxsdk.module.telemetry",
@@ -3423,6 +3459,7 @@
   {
     "id": 194,
     "name": "CleverTap",
+    "iconUrl": "icon/clevertap.svg",
     "company": "CleverTap",
     "searchKeyword": [
       "com.clevertap."
@@ -3439,6 +3476,7 @@
   {
     "id": 195,
     "name": "myTracker",
+    "iconUrl": "icon/vk.svg",
     "company": "VK",
     "searchKeyword": [
       "com.my.tracker."
@@ -3537,6 +3575,7 @@
   {
     "id": 201,
     "name": "Pilgrim by Foursquare",
+    "iconUrl": "icon/foursquare.svg",
     "company": "Foursquare",
     "searchKeyword": [
       "com.foursquare.pilgrim",
@@ -3635,6 +3674,7 @@
   {
     "id": 207,
     "name": "deltaDNA",
+    "iconUrl": "icon/unity3d.svg",
     "company": "Unity",
     "searchKeyword": [
       "com.deltadna"
@@ -3667,6 +3707,7 @@
   {
     "id": 209,
     "name": "HyprMX",
+    "iconUrl": "icon/hyprmx.png",
     "company": "Verve",
     "searchKeyword": [
       "com.hyprmx.android.sdk."
@@ -3683,6 +3724,7 @@
   {
     "id": 210,
     "name": "Duapps",
+    "iconUrl": "icon/baidu.svg",
     "company": "Baidu",
     "searchKeyword": [
       "com.duapps."
@@ -3699,6 +3741,7 @@
   {
     "id": 211,
     "name": "Swrve",
+    "iconUrl": "icon/messagegears.svg",
     "company": "MessageGears",
     "searchKeyword": [
       "com.swrve.sdk"
@@ -3716,6 +3759,7 @@
   {
     "id": 212,
     "name": "OneSignal",
+    "iconUrl": "icon/onesignal.svg",
     "company": "OneSignal",
     "searchKeyword": [
       "com.onesignal."
@@ -3749,6 +3793,7 @@
   {
     "id": 214,
     "name": "Startapp",
+    "iconUrl": "icon/start-io.svg",
     "company": "Start.io",
     "searchKeyword": [
       "com.startapp."
@@ -3777,6 +3822,7 @@
   {
     "id": 215,
     "name": "AerServ",
+    "iconUrl": "icon/inmobi.svg",
     "company": "InMobi",
     "searchKeyword": [
       "com.aerserv.sdk."
@@ -3810,6 +3856,7 @@
   {
     "id": 217,
     "name": "myTarget",
+    "iconUrl": "icon/vk.svg",
     "company": "VK",
     "searchKeyword": [
       "com.my.target."
@@ -3826,6 +3873,7 @@
   {
     "id": 218,
     "name": "Tapjoy",
+    "iconUrl": "icon/unity3d.svg",
     "company": "Unity",
     "searchKeyword": [
       "com.tapjoy."
@@ -3913,6 +3961,7 @@
   {
     "id": 222,
     "name": "Auditude",
+    "iconUrl": "icon/adobe.svg",
     "company": "Adobe",
     "searchKeyword": [
       "com.auditude.ads"
@@ -3958,6 +4007,7 @@
   {
     "id": 225,
     "name": "Instabug",
+    "iconUrl": "icon/luciq.svg",
     "company": "Luciq",
     "searchKeyword": [
       "com.instabug."
@@ -3971,6 +4021,7 @@
   {
     "id": 226,
     "name": "Bugsnag",
+    "iconUrl": "icon/bugsnag.svg",
     "company": "SmartBear",
     "searchKeyword": [
       "com.bugsnag."
@@ -4172,6 +4223,7 @@
   {
     "id": 238,
     "name": "Salesforce Marketing Cloud",
+    "iconUrl": "icon/salesforce.svg",
     "company": "Salesforce",
     "searchKeyword": [
       "com.salesforce.marketingcloud"
@@ -4185,6 +4237,7 @@
   {
     "id": 239,
     "name": "Mozilla Telemetry",
+    "iconUrl": "icon/mozilla.svg",
     "company": "Mozilla",
     "searchKeyword": [
       "org.mozilla.telemetry",
@@ -4381,6 +4434,7 @@
   {
     "id": 252,
     "name": "Wootric",
+    "iconUrl": "icon/qualtrics.svg",
     "company": "Qualtrics",
     "searchKeyword": [
       "com.wootric.androidsdk."
@@ -4444,6 +4498,7 @@
   {
     "id": 256,
     "name": "Microsoft Visual Studio App Center Crashes",
+    "iconUrl": "icon/visual-studio-app-center.svg",
     "company": "Microsoft",
     "searchKeyword": [
       "com.microsoft.appcenter.crashes"
@@ -4457,6 +4512,7 @@
   {
     "id": 257,
     "name": "Webtrekk",
+    "iconUrl": "icon/mapp.svg",
     "company": "Mapp",
     "searchKeyword": [
       "com.webtrekk.webtrekksdk"
@@ -4470,6 +4526,7 @@
   {
     "id": 258,
     "name": "Google Analytics Plugin (Cordova)",
+    "iconUrl": "icon/googleanalytics.svg",
     "company": "Google",
     "searchKeyword": [
       "com.danielcwilson.plugins.analytics"
@@ -4509,6 +4566,7 @@
   {
     "id": 261,
     "name": "Microsoft Visual Studio App Center Analytics",
+    "iconUrl": "icon/visual-studio-app-center.svg",
     "company": "Microsoft",
     "searchKeyword": [
       "com.microsoft.appcenter.analytics",
@@ -4706,6 +4764,7 @@
   {
     "id": 275,
     "name": "Tapdaq",
+    "iconUrl": "icon/unity3d.svg",
     "company": "Unity",
     "searchKeyword": [
       "com.tapdaq.sdk.",
@@ -4798,6 +4857,7 @@
   {
     "id": 281,
     "name": "Emarsys Predict",
+    "iconUrl": "icon/sap.svg",
     "company": "SAP",
     "searchKeyword": [
       "com.emarsys.predict"
@@ -4863,6 +4923,7 @@
   {
     "id": 285,
     "name": "MoEngage",
+    "iconUrl": "icon/moengage.svg",
     "company": "MoEngage",
     "searchKeyword": [
       "com.moengage.",
@@ -4896,6 +4957,7 @@
   {
     "id": 287,
     "name": "Tealeaf",
+    "iconUrl": "icon/acoustic.svg",
     "company": "Acoustic",
     "searchKeyword": [
       "com.tl.uic.Tealeaf"
@@ -5128,6 +5190,7 @@
   {
     "id": 303,
     "name": "PushSpring",
+    "iconUrl": "icon/t-mobile.svg",
     "company": "T-Mobile",
     "searchKeyword": [
       "com.pushspring.sdk.PushSpring"
@@ -5160,6 +5223,7 @@
   {
     "id": 305,
     "name": "Radar",
+    "iconUrl": "icon/radar.svg",
     "company": "Radar",
     "searchKeyword": [
       "io.radar.sdk.Radar"
@@ -5289,6 +5353,7 @@
   {
     "id": 313,
     "name": "Bitly",
+    "iconUrl": "icon/bitly.svg",
     "company": "Bitly",
     "searchKeyword": [
       "com.bitly.Bitly"
@@ -5319,6 +5384,7 @@
   {
     "id": 315,
     "name": "Esri ArcGIS",
+    "iconUrl": "icon/arcgis.svg",
     "company": "Esri",
     "searchKeyword": [
       "com.esri.arcgisruntime."
@@ -5332,6 +5398,7 @@
   {
     "id": 316,
     "name": "GIPHY Analytics",
+    "iconUrl": "icon/shutterstock.svg",
     "company": "Shutterstock",
     "searchKeyword": [
       "com.giphy.sdk.analytics",
@@ -5408,6 +5475,7 @@
   {
     "id": 321,
     "name": "Parse.ly",
+    "iconUrl": "icon/automattic.svg",
     "company": "Automattic",
     "searchKeyword": [
       "com.parsely.parselyandroid"
@@ -5540,6 +5608,7 @@
   {
     "id": 330,
     "name": "Factual",
+    "iconUrl": "icon/foursquare.svg",
     "company": "Foursquare",
     "searchKeyword": [
       "com.factual.engine",
@@ -5625,6 +5694,7 @@
   {
     "id": 336,
     "name": "Verizon Ads",
+    "iconUrl": "icon/yahoo.svg",
     "company": "Yahoo",
     "searchKeyword": [
       "com.verizon.ads",
@@ -5783,6 +5853,7 @@
   {
     "id": 346,
     "name": "Akamai MAP",
+    "iconUrl": "icon/akamai.svg",
     "company": "Akamai",
     "searchKeyword": [
       "com.akamai.android.sdk.AkaMap"
@@ -5796,6 +5867,7 @@
   {
     "id": 347,
     "name": "Mail.ru",
+    "iconUrl": "icon/vk.svg",
     "company": "VK",
     "searchKeyword": [
       "ru.mail.mrgservice.advertising",
@@ -5833,6 +5905,7 @@
   {
     "id": 349,
     "name": "Alimama (formerly AdsMogo)",
+    "iconUrl": "icon/alibaba.svg",
     "company": "Alibaba",
     "searchKeyword": [
       "com.adsmogo.",
@@ -5851,6 +5924,7 @@
   {
     "id": 350,
     "name": "AnySDK",
+    "iconUrl": "icon/cocos.svg",
     "company": "Cocos",
     "searchKeyword": [
       "com.anysdk.framework.AnalyticsWrapper",
@@ -6093,6 +6167,7 @@
   {
     "id": 366,
     "name": "OpenBack",
+    "iconUrl": "icon/x.svg",
     "company": "X",
     "searchKeyword": [
       "com.openback"
@@ -6269,6 +6344,7 @@
   {
     "id": 377,
     "name": "Appodeal Stack",
+    "iconUrl": "icon/appodeal.svg",
     "company": "Appodeal",
     "searchKeyword": [
       "com.explorestack."
@@ -6348,6 +6424,7 @@
   {
     "id": 383,
     "name": "JumpTap",
+    "iconUrl": "icon/yahoo.svg",
     "company": "Yahoo",
     "searchKeyword": [
       "com.jumptap.adtag."
@@ -6455,6 +6532,7 @@
   {
     "id": 391,
     "name": "VKontakte SDK",
+    "iconUrl": "icon/vk.svg",
     "company": "VK",
     "searchKeyword": [
       "com.vk.sdk.",
@@ -6525,6 +6603,7 @@
   {
     "id": 396,
     "name": "Anvato (A Google Company)",
+    "iconUrl": "icon/google.svg",
     "company": "Google",
     "searchKeyword": [
       "com.anvato.androidsdk."
@@ -6640,6 +6719,7 @@
   {
     "id": 404,
     "name": "Janrain",
+    "iconUrl": "icon/akamai.svg",
     "company": "Akamai",
     "searchKeyword": [
       "com.janrain.android",
@@ -6700,6 +6780,7 @@
   {
     "id": 408,
     "name": "ScoreLoop",
+    "iconUrl": "icon/blackberry.svg",
     "company": "BlackBerry",
     "searchKeyword": [
       "com.scoreloop.client.android"
@@ -6713,6 +6794,7 @@
   {
     "id": 409,
     "name": "Alooma",
+    "iconUrl": "icon/google.svg",
     "company": "Google",
     "searchKeyword": [
       "com.github.aloomaio.androidsdk"
@@ -6755,6 +6837,7 @@
   {
     "id": 412,
     "name": "Bolts",
+    "iconUrl": "icon/meta.svg",
     "company": "Meta",
     "searchKeyword": [
       "com.parse.bolts"
@@ -6768,6 +6851,7 @@
   {
     "id": 413,
     "name": "Cedexis Radar",
+    "iconUrl": "icon/citrix.svg",
     "company": "Citrix",
     "searchKeyword": [
       "com.cedexis"
@@ -6893,6 +6977,7 @@
   {
     "id": 422,
     "name": "Snapchat Login Kit",
+    "iconUrl": "icon/snapchat.svg",
     "company": "Snap",
     "searchKeyword": [
       "com.snapchat.kit.sdk.SnapLogin"
@@ -6993,6 +7078,7 @@
   {
     "id": 429,
     "name": "IBM Mobile Marketing (Acoustic)",
+    "iconUrl": "icon/acoustic.svg",
     "company": "Acoustic",
     "searchKeyword": [
       "com.ibm.mce.sdk.",
@@ -7092,6 +7178,7 @@
   {
     "id": 436,
     "name": "Adjust Unbotify",
+    "iconUrl": "icon/adjust.svg",
     "company": "AppLovin",
     "searchKeyword": [
       "com.unbotify.mobile.sdk."
@@ -7118,6 +7205,7 @@
   {
     "id": 438,
     "name": "Marketo (an Adobe Company)",
+    "iconUrl": "icon/adobe.svg",
     "company": "Adobe",
     "searchKeyword": [
       "com.marketo."
@@ -7151,6 +7239,7 @@
   {
     "id": 440,
     "name": "Rollbar",
+    "iconUrl": "icon/rollbar.svg",
     "company": "Rollbar",
     "searchKeyword": [
       "com.rollbar.android."
@@ -7164,6 +7253,7 @@
   {
     "id": 441,
     "name": "Snap Ad Kit",
+    "iconUrl": "icon/snapchat.svg",
     "company": "Snap",
     "searchKeyword": [
       "com.snap.adkit",
@@ -7194,6 +7284,7 @@
   {
     "id": 443,
     "name": "UserExperior",
+    "iconUrl": "icon/clevertap.svg",
     "company": "CleverTap",
     "searchKeyword": [
       "com.userexperior"
@@ -7458,6 +7549,7 @@
   {
     "id": 461,
     "name": "ADSuyi SDK",
+    "iconUrl": "icon/admobile.png",
     "company": "ADmobile",
     "searchKeyword": [
       "cn.admobiletop.adsuyi."
@@ -7524,7 +7616,6 @@
   {
     "id": 466,
     "name": "Honor Ad Alliance",
-    "iconUrl": "icon/honor.svg",
     "company": "Honor",
     "searchKeyword": [
       "com.hihonor.adsdk."
@@ -7570,6 +7661,7 @@
   {
     "id": 470,
     "name": "Audience Studio (Krux)",
+    "iconUrl": "icon/salesforce.svg",
     "company": "Salesforce",
     "searchKeyword": [
       "com.krux.androidsdk"
@@ -7599,6 +7691,7 @@
   {
     "id": 472,
     "name": "Backtrace",
+    "iconUrl": "icon/sauce-labs.svg",
     "company": "Sauce Labs",
     "searchKeyword": [
       "com.github.backtrace-labs.",
@@ -7616,6 +7709,7 @@
   {
     "id": 473,
     "name": "Sentry",
+    "iconUrl": "icon/sentry.svg",
     "company": "Sentry",
     "searchKeyword": [
       "io.sentry.",
@@ -7630,6 +7724,7 @@
   {
     "id": 474,
     "name": "Yueying Crash SDK",
+    "iconUrl": "icon/alibaba.svg",
     "company": "Alibaba",
     "searchKeyword": [
       "com.uc.crashsdk",
@@ -7703,6 +7798,7 @@
   {
     "id": 480,
     "name": "Tianmu Ads",
+    "iconUrl": "icon/admobile.png",
     "company": "ADmobile",
     "searchKeyword": [
       "com.tianmu."
@@ -7727,6 +7823,7 @@
   {
     "id": 482,
     "name": "Umeng Union Ads",
+    "iconUrl": "icon/umeng.svg",
     "company": "Alibaba",
     "searchKeyword": [
       "com.umeng.union."
@@ -7766,6 +7863,7 @@
   {
     "id": 485,
     "name": "Neura",
+    "iconUrl": "icon/agero.svg",
     "company": "Agero",
     "searchKeyword": [
       "com.neura."
@@ -7829,6 +7927,7 @@
   {
     "id": 490,
     "name": "Mapp Engage (Appoxee)",
+    "iconUrl": "icon/mapp.svg",
     "company": "Mapp",
     "searchKeyword": [
       "com.appoxee."
@@ -7879,6 +7978,7 @@
   {
     "id": 494,
     "name": "Indigitall",
+    "iconUrl": "icon/indigitall.svg",
     "company": "indigitall",
     "searchKeyword": [
       "net.indigitall.",
@@ -7942,6 +8042,7 @@
   {
     "id": 499,
     "name": "EngageLab",
+    "iconUrl": "icon/jiguang.svg",
     "company": "Aurora Mobile",
     "searchKeyword": [
       "com.engagelab."
@@ -7955,6 +8056,7 @@
   {
     "id": 500,
     "name": "TradPlus",
+    "iconUrl": "icon/tradplus.png",
     "company": "TradPlus",
     "searchKeyword": [
       "com.tradplus."
@@ -7981,6 +8083,7 @@
   {
     "id": 502,
     "name": "NAVER GFP Ads",
+    "iconUrl": "icon/naver.svg",
     "company": "NAVER",
     "searchKeyword": [
       "com.naver.gfpsdk."
@@ -8068,6 +8171,7 @@
   {
     "id": 509,
     "name": "WonderPush",
+    "iconUrl": "icon/brevo.svg",
     "company": "Brevo",
     "searchKeyword": [
       "com.wonderpush."
@@ -8272,6 +8376,7 @@
   {
     "id": 524,
     "name": "Shuqi Novel advertisement",
+    "iconUrl": "icon/alibaba.svg",
     "company": "Alibaba",
     "searchKeyword": [
       "com.shuqi.controller.ad.huichuan."
@@ -8300,6 +8405,7 @@
   {
     "id": 526,
     "name": "Xianyu advertisement",
+    "iconUrl": "icon/alibaba.svg",
     "company": "Alibaba",
     "searchKeyword": [
       "com.taobao.fleamarket.splashad."
