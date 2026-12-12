@@ -8412,11 +8412,12 @@
     "iconUrl": "icon/alibaba.svg",
     "company": "阿里巴巴",
     "searchKeyword": [
-      "com.taobao.fleamarket.splashad."
+      "com.taobao.fleamarket.splashad.",
+      "com.taobao.idlefish.ads."
     ],
     "useRegexSearch": false,
-    "description": "闲鱼的开屏广告模块在应用启动时展示广告。",
-    "sideEffect": "此模块展示的开屏广告将不再出现。",
+    "description": "闲鱼在应用启动时展示开屏广告，也会在用户浏览时展示广告。",
+    "sideEffect": "开屏广告和部分应用内广告可能不再显示。",
     "contributors": [
       "@nmsglmg"
     ]
@@ -8502,6 +8503,103 @@
     "useRegexSearch": false,
     "description": "欢太主题商店的互动桌面模块通过此界面展示开屏广告。",
     "sideEffect": "此界面展示的开屏广告将不再出现。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 533,
+    "name": "腾讯音乐广告",
+    "company": "腾讯音乐",
+    "searchKeyword": [
+      "com.tencentmusic.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "波点音乐等应用集成了腾讯音乐广告 SDK，其中包括广告页面和内容提供器。",
+    "sideEffect": "广告页面可能无法打开。停用内容提供器可能影响广告 SDK 初始化。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 534,
+    "name": "酷盈广告",
+    "company": "Taku",
+    "searchKeyword": [
+      "com.smartdigimkt.sdk.basead.ui."
+    ],
+    "useRegexSearch": false,
+    "description": "酷盈广告 SDK 通过这些页面展示全屏广告和广告落地页，并在退出激励广告时显示确认对话框。",
+    "sideEffect": "广告和落地页可能无法打开，观看广告后才能领取的奖励可能无法获得。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 535,
+    "name": "OneAd 激励广告",
+    "company": "凡提科技",
+    "searchKeyword": [
+      "com.insightvision.openadsdk.template.rendering.reward.activity."
+    ],
+    "useRegexSearch": false,
+    "description": "OneAd SDK 通过这些页面展示激励广告，用户观看后可领取奖励。",
+    "sideEffect": "激励广告可能无法打开，导致用户无法领取相应奖励。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 536,
+    "name": "超级汇川广告",
+    "company": "爱禾网络",
+    "searchKeyword": [
+      "com.noah.sdk.business.rewardvideo.",
+      "com.noah.adn.huichuan.view.rewardvideo.",
+      "com.noah.sdk.business.rewardfeed.feed."
+    ],
+    "useRegexSearch": false,
+    "description": "超级汇川广告 SDK 用于展示激励视频广告和信息流激励广告。",
+    "sideEffect": "激励视频可能无法播放，信息流中的激励广告可能不再显示，相应奖励也可能无法领取。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 537,
+    "name": "ZJ ADX 广告",
+    "searchKeyword": [
+      "com.zj.adx.sdk.lz.activity."
+    ],
+    "useRegexSearch": false,
+    "description": "应用通过 ZJ ADX 模块打开广告页面。",
+    "sideEffect": "ZJ ADX 提供的广告页面可能无法打开。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 538,
+    "name": "ZJ AdPro 广告",
+    "searchKeyword": [
+      "com.zj.adpro.activity."
+    ],
+    "useRegexSearch": false,
+    "description": "应用通过 ZJ AdPro 模块展示广告。",
+    "sideEffect": "ZJ AdPro 提供的广告可能不再显示。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 539,
+    "name": "疑似广告组件（kwad）",
+    "searchKeyword": [
+      "com.asjdhjhd.mgd.p5.kwad."
+    ],
+    "useRegexSearch": false,
+    "description": "此混淆包可能封装了快手广告 SDK，具体来源尚未确认。",
+    "sideEffect": "停用这些组件可能影响依赖此模块的其他功能。",
     "contributors": [
       "@nmsglmg"
     ]

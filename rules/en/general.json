@@ -8412,11 +8412,12 @@
     "iconUrl": "icon/alibaba.svg",
     "company": "Alibaba",
     "searchKeyword": [
-      "com.taobao.fleamarket.splashad."
+      "com.taobao.fleamarket.splashad.",
+      "com.taobao.idlefish.ads."
     ],
     "useRegexSearch": false,
-    "description": "The Xianyu app's startup advertising module displays advertisements when the app opens.",
-    "sideEffect": "Startup advertisements shown by this module will no longer appear.",
+    "description": "Xianyu displays ads when the app starts and while users browse the app.",
+    "sideEffect": "Startup ads and other in-app ads served by these modules may no longer appear.",
     "contributors": [
       "@nmsglmg"
     ]
@@ -8502,6 +8503,103 @@
     "useRegexSearch": false,
     "description": "The interactive desktop module in HeyTap Theme Store uses this activity to display splash ads.",
     "sideEffect": "Splash ads shown by this activity will no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 533,
+    "name": "Tencent Music Ads",
+    "company": "Tencent Music",
+    "searchKeyword": [
+      "com.tencentmusic.ad."
+    ],
+    "useRegexSearch": false,
+    "description": "The Tencent Music ad SDK includes an ad screen and a content provider used in apps such as Bodian Music.",
+    "sideEffect": "Ad screens may fail to open. Disabling the provider may affect SDK initialization.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 534,
+    "name": "Kuying Ads",
+    "company": "Taku",
+    "searchKeyword": [
+      "com.smartdigimkt.sdk.basead.ui."
+    ],
+    "useRegexSearch": false,
+    "description": "The Kuying SDK displays full-screen ads, ad landing pages and a confirmation dialog when a user leaves a rewarded ad.",
+    "sideEffect": "Ads and their landing pages may fail to open. Users may be unable to claim rewards for watching ads.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 535,
+    "name": "OneAd Rewarded Ads",
+    "company": "Fanti",
+    "searchKeyword": [
+      "com.insightvision.openadsdk.template.rendering.reward.activity."
+    ],
+    "useRegexSearch": false,
+    "description": "The OneAd SDK uses these screens to display ads that users can watch for rewards.",
+    "sideEffect": "Rewarded ads may fail to open, preventing users from earning the associated rewards.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 536,
+    "name": "Super Huichuan Ads",
+    "company": "Aihe",
+    "searchKeyword": [
+      "com.noah.sdk.business.rewardvideo.",
+      "com.noah.adn.huichuan.view.rewardvideo.",
+      "com.noah.sdk.business.rewardfeed.feed."
+    ],
+    "useRegexSearch": false,
+    "description": "The Super Huichuan SDK displays rewarded videos and rewarded ads in content feeds.",
+    "sideEffect": "Rewarded videos and feed ads may stop appearing. Users may be unable to earn rewards from these ads.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 537,
+    "name": "ZJ ADX",
+    "searchKeyword": [
+      "com.zj.adx.sdk.lz.activity."
+    ],
+    "useRegexSearch": false,
+    "description": "The ZJ ADX module opens ad pages within the app.",
+    "sideEffect": "Ad pages opened through ZJ ADX may fail to load.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 538,
+    "name": "ZJ AdPro",
+    "searchKeyword": [
+      "com.zj.adpro.activity."
+    ],
+    "useRegexSearch": false,
+    "description": "The ZJ AdPro module displays ads within the app.",
+    "sideEffect": "Ads displayed through ZJ AdPro may no longer appear.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 539,
+    "name": "Suspected ad components (kwad)",
+    "searchKeyword": [
+      "com.asjdhjhd.mgd.p5.kwad."
+    ],
+    "useRegexSearch": false,
+    "description": "This obfuscated package may wrap the Kuaishou ad SDK. Its origin is unconfirmed.",
+    "sideEffect": "Disabling these components may affect other app features that share this package.",
     "contributors": [
       "@nmsglmg"
     ]
