@@ -8603,5 +8603,19 @@
     "contributors": [
       "@nmsglmg"
     ]
+  },
+  {
+    "id": 540,
+    "name": "传音 Athena 遥测",
+    "company": "传音",
+    "searchKeyword": [
+      "com.transsion.athena.aidl."
+    ],
+    "useRegexSearch": false,
+    "description": "传音 Athena 遥测与分析框架集成在 Tecno、Infinix、itel 设备的 HiOS、XOS 和 itelOS 系统及预装应用中，其 AIDL 服务用于在后台收集应用使用遥测数据和跨应用设备标识。",
+    "sideEffect": "传音应用与 Athena 服务的后台遥测 IPC 将停止。核心应用功能通常不受影响，但部分传音系统应用可能会记录服务绑定失败日志。",
+    "contributors": [
+      "@hamzamaqsood877"
+    ]
   }
 ]

@@ -8603,5 +8603,19 @@
     "contributors": [
       "@nmsglmg"
     ]
+  },
+  {
+    "id": 540,
+    "name": "Transsion Athena Telemetry",
+    "company": "Transsion",
+    "searchKeyword": [
+      "com.transsion.athena.aidl."
+    ],
+    "useRegexSearch": false,
+    "description": "Transsion's Athena telemetry and analytics framework is bundled in HiOS, XOS, and itelOS system and OEM apps on Tecno, Infinix, and itel devices. Its AIDL service collects app usage telemetry and cross-app device identifiers in the background.",
+    "sideEffect": "Background telemetry IPC to the Athena service stops. Core app features generally keep working, though some Transsion system apps may log binding failures.",
+    "contributors": [
+      "@hamzamaqsood877"
+    ]
   }
 ]
