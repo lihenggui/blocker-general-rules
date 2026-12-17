@@ -8297,6 +8297,7 @@
     "searchKeyword": [
       "com.ltmb.ltadsdk.adx.ad.",
       "com.ltmb.ltsdk.core.mt.ad.",
+      "com.ltmb.ltsdk.core.tp.sdk.basead.ui.",
       "com.ltmb.ltsdk.core.view.ad.",
       "com.ltmb.ltsdk.art.ad."
     ],
@@ -8616,6 +8617,35 @@
     "sideEffect": "Background telemetry IPC to the Athena service stops. Core app features generally keep working, though some Transsion system apps may log binding failures.",
     "contributors": [
       "@hamzamaqsood877"
+    ]
+  },
+  {
+    "id": 541,
+    "name": "Meishu Ads",
+    "company": "Meishu",
+    "searchKeyword": [
+      "com.meishu.sdk.activity."
+    ],
+    "useRegexSearch": false,
+    "description": "The Meishu (AdMate) Android advertising SDK displays in-app ads and ad landing pages.",
+    "sideEffect": "Ads and landing pages served by the Meishu SDK may fail to open, and features that depend on rewarded ads may be unavailable.",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 542,
+    "name": "Baidu Netdisk advertisement",
+    "iconUrl": "icon/baidu.svg",
+    "company": "Baidu",
+    "searchKeyword": [
+      "com.baidu.netdisk.advertise.ui."
+    ],
+    "useRegexSearch": false,
+    "description": "The in-app advertising UI module displays advertisements and promotions in Baidu Netdisk.",
+    "sideEffect": "Advertisements and promotional screens displayed by this module may no longer appear.",
+    "contributors": [
+      "@nmsglmg"
     ]
   }
 ]

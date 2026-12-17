@@ -8297,6 +8297,7 @@
     "searchKeyword": [
       "com.ltmb.ltadsdk.adx.ad.",
       "com.ltmb.ltsdk.core.mt.ad.",
+      "com.ltmb.ltsdk.core.tp.sdk.basead.ui.",
       "com.ltmb.ltsdk.core.view.ad.",
       "com.ltmb.ltsdk.art.ad."
     ],
@@ -8616,6 +8617,35 @@
     "sideEffect": "传音应用与 Athena 服务的后台遥测 IPC 将停止。核心应用功能通常不受影响，但部分传音系统应用可能会记录服务绑定失败日志。",
     "contributors": [
       "@hamzamaqsood877"
+    ]
+  },
+  {
+    "id": 541,
+    "name": "美数广告",
+    "company": "美数科技",
+    "searchKeyword": [
+      "com.meishu.sdk.activity."
+    ],
+    "useRegexSearch": false,
+    "description": "美数广告 SDK（AdMate）用于在 Android 应用内展示广告及广告落地页。",
+    "sideEffect": "由美数广告 SDK 展示的广告和落地页可能无法打开，依赖激励广告的功能可能无法使用。",
+    "contributors": [
+      "@nmsglmg"
+    ]
+  },
+  {
+    "id": 542,
+    "name": "百度网盘广告",
+    "iconUrl": "icon/baidu.svg",
+    "company": "百度",
+    "searchKeyword": [
+      "com.baidu.netdisk.advertise.ui."
+    ],
+    "useRegexSearch": false,
+    "description": "百度网盘通过此广告界面模块展示应用内广告和推广内容。",
+    "sideEffect": "此模块展示的广告和推广界面可能不再出现。",
+    "contributors": [
+      "@nmsglmg"
     ]
   }
 ]
